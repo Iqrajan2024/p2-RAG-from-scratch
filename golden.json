@@ -1,0 +1,183 @@
+[
+    {
+        "question": "According to the undergraduate admissions brochure, how many students has SFAO supported with merit- and need-based scholarships?",
+        "answer": "The brochure says SFAO has provided scholarship assistance to over 8,055 deserving students.",
+        "chunk_ids": [
+            "01_undergraduate_admission_brochure.pdf p6#0"
+        ],
+        "type": "direct",
+        "origin": "from_documents"
+    },
+    {
+        "question": "What total semester fee does the undergraduate fee schedule list for English & Applied Linguistics?",
+        "answer": "The listed total is Rs. 54,500 per semester.",
+        "chunk_ids": [
+            "02_undergraduate_fee_structure.pdf p3#0"
+        ],
+        "type": "direct",
+        "origin": "from_documents"
+    },
+    {
+        "question": "How much is the foreign verification fee for a degree or DMC?",
+        "answer": "Foreign verification costs $50 per document, or the equivalent amount in Pakistani rupees at that day's exchange rate.",
+        "chunk_ids": [
+            "04_examination_section.pdf p4#0"
+        ],
+        "type": "direct",
+        "origin": "from_documents"
+    },
+    {
+        "question": "What is the minimum marks requirement for admission to the BS English program?",
+        "answer": "Applicants need at least 45% marks in Intermediate or an equivalent qualification.",
+        "chunk_ids": [
+            "10_bs_english_syllabus.pdf p2#0"
+        ],
+        "type": "direct",
+        "origin": "from_documents"
+    },
+    {
+        "question": "How long is the BS Archaeology program, and how many total credit hours does it require?",
+        "answer": "It is a four-year program spanning eight semesters and requiring 133 credit hours.",
+        "chunk_ids": [
+            "06_bs_archaeology.pdf p1#1"
+        ],
+        "type": "direct",
+        "origin": "from_documents"
+    },
+    {
+        "question": "Who decides a PhD Computer Science student's research specialization, and at what stage?",
+        "answer": "The Graduate Studies Committee decides the specialization at the time of the proposal defense.",
+        "chunk_ids": [
+            "11_phd_computer_science_syllabus.pdf p2#3"
+        ],
+        "type": "direct",
+        "origin": "from_documents"
+    },
+    {
+        "question": "I'm a Khyber Pakhtunkhwa applicant starting a BS degree and want to know whether KPEF could help. What income and academic limits apply, and how much tuition can it cover?",
+        "answer": "The applicant must have a Khyber Pakhtunkhwa domicile, be newly enrolled in the first year of a four-year BS or an MS program, have at least 70% marks or a 3.00 CGPA, and have combined monthly parental or guardian income no higher than Rs. 160,000. The scholarship covers up to 80% of tuition and is not fully funded.",
+        "chunk_ids": [
+            "03_scolarships_financial_aid.pdf p10#0"
+        ],
+        "type": "paraphrase",
+        "origin": "own_words"
+    },
+    {
+        "question": "If I rewrite someone else's ideas in my own words without crediting them, does the HEC policy still treat that as plagiarism?",
+        "answer": "Yes. The policy defines plagiarism as taking another person's thoughts, writings, or inventions as one's own, and includes purposely paraphrasing another author's work without citing the source.",
+        "chunk_ids": [
+            "08_plagiarism_policy.pdf p1#1",
+            "08_plagiarism_policy.pdf p2#0",
+            "08_plagiarism_policy.pdf p2#2"
+        ],
+        "type": "paraphrase",
+        "origin": "own_words"
+    },
+    {
+        "question": "What should I cover in the short opening summary of my internship report?",
+        "answer": "The executive summary should briefly summarize the report and cover its purpose, methods, results, conclusions, and recommendations.",
+        "chunk_ids": [
+            "07_internship_report_format.pdf p1#0",
+            "07_internship_report_format.pdf p1#3"
+        ],
+        "type": "paraphrase",
+        "origin": "own_words"
+    },
+    {
+        "question": "I can't use email to reset my university Wi-Fi password because no email is registered for my account. What does the guide say to do?",
+        "answer": "Route the password-reset request through your Head of Department (HoD).",
+        "chunk_ids": [
+            "09_EDUROAM_access_guide.pdf p1#2"
+        ],
+        "type": "paraphrase",
+        "origin": "own_words"
+    },
+    {
+        "question": "What hands-on field experience can students get in the BS Archaeology program?",
+        "answer": "The program provides field training in excavation, site surveying, stratigraphic recording, 3D mapping, and artifact documentation.",
+        "chunk_ids": [
+            "06_bs_archaeology.pdf p1#2"
+        ],
+        "type": "paraphrase",
+        "origin": "own_words"
+    },
+    {
+        "question": "What is the exact course code and title for Introduction to Literature-I in the BS English scheme?",
+        "answer": "ENG-105 — Introduction to Literature-I.",
+        "chunk_ids": [
+            "10_bs_english_syllabus.pdf p3#0",
+            "10_bs_english_syllabus.pdf p4#0"
+        ],
+        "type": "exact_term",
+        "origin": "from_documents"
+    },
+    {
+        "question": "What exact course code is listed for Fundamentals of GIS in the BS Archaeology scheme?",
+        "answer": "GM-324 — Fundamentals of GIS.",
+        "chunk_ids": [
+            "06_bs_archaeology.pdf p2#1"
+        ],
+        "type": "exact_term",
+        "origin": "from_documents"
+    },
+    {
+        "question": "Which research area appears as item 17 in the PhD Computer Science specialization list?",
+        "answer": "Information Retrieval.",
+        "chunk_ids": [
+            "11_phd_computer_science_syllabus.pdf p3#0"
+        ],
+        "type": "exact_term",
+        "origin": "from_documents"
+    },
+    {
+        "question": "How long is the BS Peace and Conflict Studies program, what credit-hour range does it require, and what attendance is needed to sit exams?",
+        "answer": "The program lasts four years over eight semesters and requires 127–139 credit hours. Students need 70% attendance overall and at least 60% in each semester to be eligible for exams.",
+        "chunk_ids": [
+            "05_bs_peace_conflict_studies.pdf p1#0",
+            "05_bs_peace_conflict_studies.pdf p1#2"
+        ],
+        "type": "multi_part",
+        "origin": "own_words"
+    },
+    {
+        "question": "What font and spacing rules should I follow for an internship report, and what chapters should it contain?",
+        "answer": "Use Times New Roman, with 14-point bold main headings, 13-point bold subheadings, 12-point body text, and 1.5 line spacing. The report should contain chapters on the report introduction, organization overview, what was learned, analysis, and recommendations and conclusion.",
+        "chunk_ids": [
+            "07_internship_report_format.pdf p1#0",
+            "07_internship_report_format.pdf p1#1"
+        ],
+        "type": "multi_part",
+        "origin": "own_words"
+    },
+    {
+        "question": "For Fall 2026 undergraduate admissions, when is the application deadline and when will the final merit list be displayed?",
+        "answer": "Applications are due by 11:00 PM on July 27, 2026. The final merit list will be displayed online at 6:00 PM on August 11, 2026.",
+        "chunk_ids": [
+            "02_undergraduate_fee_structure.pdf p2#0",
+            "02_undergraduate_fee_structure.pdf p2#1"
+        ],
+        "type": "multi_part",
+        "origin": "from_documents"
+    },
+    {
+        "question": "What is the exact semester fee for a new BS program not listed in any of the supplied University of Peshawar documents?",
+        "answer": "I don't know.",
+        "chunk_ids": [],
+        "type": "must_refuse",
+        "origin": "own_words"
+    },
+    {
+        "question": "Which named staff member personally approved my scholarship application this year?",
+        "answer": "I don't know.",
+        "chunk_ids": [],
+        "type": "must_refuse",
+        "origin": "own_words"
+    },
+    {
+        "question": "What will the exact admission criteria and fee schedule be for the University's 2030 intake?",
+        "answer": "I don't know.",
+        "chunk_ids": [],
+        "type": "must_refuse",
+        "origin": "own_words"
+    }
+]
