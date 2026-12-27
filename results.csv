@@ -1,0 +1,4 @@
+date,run,retriever,k,golden_questions,answerable_questions,hits,recall_at_k
+2026-12-27,Assignment 5 baseline,vector-only,5,20,17,15,0.8824
+2026-12-27,Assignment 6 best,vector + BM25 RRF,5,20,17,16,0.9412
+2026-12-27,Assignment 7 final,BM25 + vector RRF,5,20,17,16,0.9412
